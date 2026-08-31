@@ -1,5 +1,3 @@
-# Incoming call handling: architecture, bugs, and fixes
-
 This documents the native Android incoming-call flow (self-managed `ConnectionService` +
 Cordova WebView) and a set of bugs found/fixed around answering calls, along with the
 reasoning behind some non-obvious implementation choices.
